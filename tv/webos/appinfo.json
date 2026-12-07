@@ -1,0 +1,12 @@
+{
+  "id": "site.webvault.tv",
+  "version": "0.1.0",
+  "vendor": "WebVault",
+  "type": "web",
+  "main": "index.html",
+  "title": "WebVault",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "resolution": "1920x1080",
+  "requiredACG": []
+}
