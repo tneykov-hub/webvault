@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./tv.css";
+import { TvNavigation } from "@/components/tv-navigation";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://webvault.site"),
@@ -46,7 +48,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           }}
         />
       </head>
-      <body>{children}</body>
+      <body><TvNavigation />{children}</body>
     </html>
   );
 }
